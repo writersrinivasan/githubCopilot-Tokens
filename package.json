@@ -1,0 +1,22 @@
+{
+  "name": "tokenwise-workshop",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test:labs": "node --test workshop-labs/*.test.mjs",
+    "reset:lab": "node workshop-labs/reset.mjs"
+  },
+  "dependencies": {
+    "@langchain/core": "^1.1.0",
+    "@langchain/groq": "^1.1.0",
+    "@langchain/langgraph": "^1.0.0",
+    "@langchain/openai": "^1.2.0",
+    "lucide-react": "^0.468.0",
+    "next": "^16.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  }
+}
